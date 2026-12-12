@@ -1,0 +1,37 @@
+.a-head{padding:34px 0 10px}.a-head h1{font-size:clamp(22px,3.2vw,36px);max-width:26em}
+.byline{color:var(--muted);font-size:14.5px}.a-act{margin-top:12px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:8px 0;border-bottom:1px solid var(--line);position:sticky;top:58px;background:var(--bg);z-index:20;scrollbar-width:thin}
+.tabs button{flex:none;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);font:600 14px var(--f-lat);cursor:pointer;white-space:nowrap}
+.tabs button.on{background:var(--main);color:var(--onmain);border-color:transparent}
+.a-grid{display:grid;grid-template-columns:230px minmax(0,1fr);gap:36px;margin-top:22px}
+.toc{position:sticky;top:116px;align-self:start;max-height:calc(100vh - 140px);overflow:auto;font-size:14px}
+.toc h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.toc a{display:block;padding:5px 12px;border-inline-start:2px solid var(--line);color:var(--muted);text-decoration:none;line-height:1.4}
+.toc a.l3{padding-inline-start:24px;font-size:13px}.toc a.l4{padding-inline-start:36px;font-size:12.5px}
+.toc a.on{border-color:var(--main);color:var(--ink);font-weight:600;background:color-mix(in srgb,var(--main) 14%,transparent)}
+.a-body{min-width:0;max-width:820px}
+.a-body h2{font-size:26px;margin-top:0}.a-body h3{font-size:20px;margin-top:1.8em}.a-body h4{font-size:17px;margin-top:1.4em;color:var(--acc2)}
+.a-body p{margin:.8em 0;text-align:start}
+.eq{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:1.1em 0;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow-x:auto;direction:ltr;font-family:'Inter',serif;font-size:17px}
+.eq>div{flex:1;text-align:center}.eq .n{flex:none;color:var(--muted)}
+.fig{margin:1.4em 0;text-align:center}.fig .imgs{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.fig img{background:#fff;border:1px solid var(--line);border-radius:10px;max-height:460px;object-fit:contain;cursor:zoom-in}
+.fig figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+.tbl{margin:1.4em 0}.tbl .cap{font-weight:600;font-size:14.5px;margin-bottom:6px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.tbl table{border-collapse:collapse;width:100%;font-size:14px;min-width:480px}
+.tbl th,.tbl td{padding:8px 12px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:color-mix(in srgb,var(--side) 16%,transparent);font-weight:600}
+.tbl tr:last-child td{border-bottom:0}.tbl td.lt{direction:ltr;text-align:start}
+.tbl .tn{font-size:13px;color:var(--muted);margin-top:6px}
+.kw{margin-top:1.2em;padding:12px 16px;border-inline-start:3px solid var(--main);background:var(--card);border-radius:8px}
+.refs{padding-inline-start:0;list-style:none;counter-reset:r}.refs li{counter-increment:r;position:relative;padding-inline-start:44px;margin:.7em 0;font-size:14.5px;direction:ltr;text-align:left}
+[dir=rtl] .refs li{padding-inline-start:0;padding-inline-end:0}
+.refs li::before{content:"[" counter(r) "]";position:absolute;left:0;color:var(--acc2);font-weight:600}
+ul.dots{padding-inline-start:22px}
+.pdfbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.pdfbar .btn{padding:8px 14px;font-size:14px}.pdfbar select{padding:8px 10px;border-radius:10px;background:var(--card);color:var(--ink);border:1px solid var(--line);font:inherit}
+.pdfbar .zv{min-width:52px;text-align:center;font-weight:600;direction:ltr}
+.pdfview{overflow:auto;max-height:78vh;border:1px solid var(--line);border-radius:10px;background:color-mix(in srgb,var(--bg2) 70%,#888);padding:14px;text-align:center}
+.pdfview img{display:block;margin:0 auto;background:#fff;box-shadow:var(--shadow);max-width:none}
+@media(max-width:900px){.a-grid{grid-template-columns:1fr}.toc{position:static;max-height:none;display:flex;overflow-x:auto;gap:6px;padding-bottom:6px}.toc h4{display:none}.toc a{flex:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}.toc a.l3,.toc a.l4{display:none}.tabs{top:52px}}

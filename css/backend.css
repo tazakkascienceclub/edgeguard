@@ -1,0 +1,31 @@
+/* Testimoni + hasil cek pengunjung (Supabase) */
+.muted{color:var(--muted)}.small{font-size:13px}
+.kicker{color:var(--acc2);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px;margin:0 0 6px}
+.ts-grid{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:28px;align-items:start;padding-top:18px}
+@media (max-width:860px){.ts-grid{grid-template-columns:1fr}}
+.ts-grid h2{font-size:20px}
+.ts-form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.ts-form label,.ckform label{display:grid;gap:6px;margin-bottom:14px;font-size:14px;color:var(--muted)}
+.ts-form input,.ts-form textarea,.ckform input{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;width:100%}
+.ts-form textarea{resize:vertical;min-height:120px}
+.ts-form input:focus,.ts-form textarea:focus,.ckform input:focus{outline:2px solid var(--acc2);outline-offset:1px}
+.btn:disabled{opacity:.6;cursor:wait}
+.tout{min-height:1.4em;margin:8px 0;font-size:14px}
+.tout.good{color:var(--acc2)}.tout.bad{color:#f87171}
+[data-theme=light] .tout.bad{color:#b91c1c}
+.ts-list{display:grid;gap:16px}
+.ts-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.ts-card .ts-h{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.ts-card .ts-h small{display:block;color:var(--muted);font-size:13px}
+.ts-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--main);color:var(--onmain);font:700 17px var(--f-head);flex:none}
+.ts-card blockquote{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.ckform{display:grid;grid-template-columns:1fr 1fr auto;gap:0 16px;align-items:end;margin:14px 0 20px}
+.ckform .btn{margin-bottom:14px}
+.ckform p{grid-column:1/-1;margin:0}
+@media (max-width:760px){.ckform{grid-template-columns:1fr}}
+.cklist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.ckc{display:flex;flex-direction:column;gap:10px}
+.ckh b{display:block;overflow-wrap:anywhere}.ckh small{color:var(--muted);font-size:13px}
+.ckc dl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
+.ckc dt{font-size:12px;color:var(--muted)}.ckc dd{margin:0;font-weight:700}
+.ckc .btn{align-self:flex-start;margin-top:auto;padding:7px 14px;font-size:13.5px}

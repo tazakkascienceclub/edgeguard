@@ -1,0 +1,10 @@
+.inst-top{display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:center;padding:36px 0 10px}
+.inst-top img{width:200px;height:200px;border-radius:50%;box-shadow:var(--shadow)}
+.inst-top h1{font-size:clamp(24px,3.4vw,38px)}.inst-top p{color:var(--muted);max-width:40em}
+.inst-meta{display:grid;gap:6px;margin-top:10px;font-size:14.5px}.inst-meta b{color:var(--acc)}
+.inst h2{margin-top:36px;font-size:22px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.fact{padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.fact b{display:block;font:800 26px var(--f-head);color:var(--acc);direction:ltr;text-align:start;unicode-bidi:isolate}.fact span{color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}.tags span{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--side) 14%,transparent);font-size:14px}
+@media(max-width:640px){.inst-top{grid-template-columns:1fr;justify-items:center;text-align:center}.inst-top img{width:150px;height:150px}}
