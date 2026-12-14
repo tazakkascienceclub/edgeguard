@@ -8,6 +8,8 @@
 .person .fig-box{position:relative;height:100%;aspect-ratio:9/16;max-width:60vw;filter:drop-shadow(0 0 40px var(--ac))}
 .person canvas.pv,.person svg.sil,.person img.pp{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .person svg.sil{display:block}
+.person .fig-box.photo{aspect-ratio:auto;max-width:min(60vw,560px)}
+.person .fig-box.photo img.pp{object-position:50% 100%;filter:drop-shadow(0 0 2px rgba(255,255,255,.4))}
 .person .sil-ini{font:800 56px var(--f-head);fill:#0a1a2f}
 .info{position:absolute;z-index:3;inset-inline-start:max(20px,calc(50% - 560px));top:16%;max-width:min(46%,430px)}
 .info .lab{display:inline-block;padding:4px 12px;border-radius:999px;background:color-mix(in srgb,var(--ac) 22%,transparent);color:var(--ac);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border:1px solid color-mix(in srgb,var(--ac) 50%,transparent)}
@@ -27,6 +29,7 @@
 .thumbs button{width:54px;height:62px;border-radius:12px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);padding:0;cursor:pointer;overflow:hidden;opacity:.7}
 .thumbs button.on{opacity:1;border-color:var(--c);box-shadow:0 0 16px var(--c)}
 .thumbs svg{width:100%;height:100%}
+.thumbs img.tp{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
 /* gerakan masuk */
 @keyframes e1{from{opacity:0;transform:translateY(120px) scale(.6)}to{opacity:1;transform:none}}
 @keyframes e2{from{opacity:0;transform:perspective(900px) rotateY(-95deg)}to{opacity:1;transform:none}}
@@ -40,6 +43,7 @@
 @keyframes e3r{from{opacity:0;transform:translateX(45vw)}to{opacity:1;transform:none}}
 .person[data-e="4"] .fig-box{animation-name:e4}.person[data-e="5"] .fig-box{animation-name:e5;animation-duration:1.2s}.person[data-e="6"] .fig-box{animation-name:e6;animation-duration:1.4s}
 .info{animation:fi .8s .2s both}@keyframes fi{from{opacity:0;transform:translateY(14px)}to{opacity:1}}
+@media(min-width:1000px){.person{inset-inline:32% 0}}
 @media(max-width:760px){
   .stage{height:calc(100vh - 70px);min-height:600px}
   .info{inset-inline:16px;top:7%;max-width:none}.info .card{display:none}

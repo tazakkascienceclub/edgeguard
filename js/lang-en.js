@@ -18,9 +18,9 @@ window.L.en = {
     a_zoom: 'Zoom', a_page: 'Page', a_prev: 'Previous page', a_next: 'Next page', a_of: 'of', a_zin: 'Zoom in', a_zout: 'Zoom out', a_pdf_note: 'Page images of the original article. Use the zoom (50–300%) and page selector.',
     a_fig: 'Figure', a_tab_label: 'Article sections', a_dl_fail: 'The download could not be started; opening the PDF in a new tab instead.',
     t_label: 'Compiler', t_role: 'Co-author', t_inst: 'KMI Pondok Modern Tazakka',
-    t_profile_ph: 'Replacement text: a short profile of this team member will be added here.',
+    t_role_lbl: 'Role',
     t_prev: 'Previous member', t_next: 'Next member', t_pause: 'Pause', t_play: 'Play', t_thumbs: 'Team members', t_stage: 'Team stage',
-    t_ph_note: 'Replacement text: member videos will be added when they are received.',
+    t_ph_note: 'Photos taken from the VOLTREX team posters.',
     i_title: 'Institution', i_name: 'KMI Pondok Modern Tazakka',
     i_sum: 'Pondok Modern Tazakka is an independent modern Islamic educational institution in Sidayu, Bandar, Batang, Central Java. It follows the KMI (Kulliyatul Mu\'allimin al-Islamiyah) education system of Gontor.',
     i_addr_l: 'Address', i_addr: 'Ds. Sidayu, Kec. Bandar, Kab. Batang, Jawa Tengah 51254',
@@ -50,6 +50,14 @@ window.L.en = {
     rm_uv: 'Phase R, evening peak', rm_ov: 'Phase T, early morning (low load)', rm_pl: 'Did not occur', rm_vu: 'Follows phase R load', rm_iu: 'Almost every peak period', rm_oc: 'Phase R (> 0.8 In)'
   },
   members: [['Nazallul Ilham', 'Muhammad'], ['Muhammad Yusuf Ihsanul', 'Fahri'], ['Muhammad Wildan Putra', 'Aji'], ['Muh. Alfian Ilman', 'Nabrisa'], ['M Zidan', 'Hafizuddin'], ['Daffa Fadhilah', 'Musthofa']],
+  team: [
+    { role: 'Leader', bio: 'Leads the team from the planning stage through the competition. He drafts the work plan, sets targets and assigns tasks to suit each member’s strengths. Besides tracking progress, he mediates when opinions differ and makes the call when the team runs into problems.' },
+    { role: 'Pro Designer', bio: 'Designs the concept and look of the competition entry. He turns the team’s ideas into clear sketches and technical drawings that guide the assembly, weighing function, aesthetics, choice of materials and ease of construction.' },
+    { role: 'Pro Designer', bio: 'Designs the concept and look of the competition entry. He turns the team’s ideas into clear sketches and technical drawings that guide the assembly, weighing function, aesthetics, choice of materials and ease of construction.' },
+    { role: 'Assembly Section', bio: 'Turns the design into a working device through assembly. His tasks include preparing the components, putting each part together and checking that the result matches the design.' },
+    { role: 'Secretary', bio: 'Handles the team’s administration and documentation. He records the outcomes of discussions, draws up the activity schedule and reminds members of deadlines. He keeps the registration files, progress reports and other supporting documents neatly organised and easy to find.' },
+    { role: 'Operational Section', bio: 'Operates the device and makes sure every function works properly. He runs the tests, records performance and identifies any technical problems that come up.' }
+  ],
   figs: {
     fig1: 'Figure 1. Architecture of the three-phase early anomaly detection system',
     fig2: 'Figure 2. (a) Detection node installed at the MDP; (b) locations of the node (MDP) and gateway (BLK building), about 356 m apart',

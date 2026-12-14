@@ -1,15 +1,16 @@
 /* Tim Peneliti: gaya "starting line-up", 6 detik per anggota.
    Bila anggota punya `video` (MP4 720x2560: warna di atas, mask abu-abu di bawah) dan `poster` (WebP transparan),
-   video diputar tersembunyi dan digabung di kanvas WebGL. Tanpa berkas itu, tampil siluet pengganti. */
+   video diputar tersembunyi dan digabung di kanvas WebGL. Bila hanya `photo` (WebP transparan, w x h), tampil foto itu.
+   Tanpa keduanya, tampil siluet pengganti. */
 (function () {
   var DUR = 6000;
   var MEMBERS = [
-    { ac: '#fde047', e: 1, video: null, poster: null },
-    { ac: '#38bdf8', e: 2, video: null, poster: null },
-    { ac: '#6ee7b7', e: 3, video: null, poster: null },
-    { ac: '#fda4af', e: 4, video: null, poster: null },
-    { ac: '#c4b5fd', e: 5, video: null, poster: null },
-    { ac: '#fdba74', e: 6, video: null, poster: null }
+    { ac: '#fde047', e: 1, photo: 'assets/team/nazallul.webp', w: 639, h: 718, video: null, poster: null },
+    { ac: '#38bdf8', e: 2, photo: 'assets/team/yusuf.webp', w: 584, h: 718, video: null, poster: null },
+    { ac: '#6ee7b7', e: 3, photo: 'assets/team/wildan.webp', w: 445, h: 718, video: null, poster: null },
+    { ac: '#fda4af', e: 4, photo: 'assets/team/alfian.webp', w: 425, h: 718, video: null, poster: null },
+    { ac: '#c4b5fd', e: 5, photo: 'assets/team/zidan.webp', w: 558, h: 718, video: null, poster: null },
+    { ac: '#fdba74', e: 6, photo: 'assets/team/daffa.webp', w: 348, h: 718, video: null, poster: null }
   ];
   var idx = 0, playing = true, t0 = 0, elapsed = 0, raf, stageOn = false, parts = [], pcv, pctx, vidRaf;
   var $ = function (id) { return document.getElementById(id); };
@@ -54,17 +55,24 @@
     v.addEventListener('error', function () { alive = false; fallback(); });
     v.play().then(function () { frame(); }).catch(function () { alive = false; fallback(); });
   }
+  function photo(m, thumb) {
+    var img = document.createElement('img'); img.className = thumb ? 'tp' : 'pp'; img.src = m.photo; img.alt = ''; img.decoding = 'async';
+    if (!thumb) { img.width = m.w; img.height = m.h; }
+    return img;
+  }
   function show(i, fromUser) {
     idx = (i + MEMBERS.length) % MEMBERS.length; elapsed = 0; t0 = 0;
     cancelAnimationFrame(vidRaf);
-    var m = MEMBERS[idx], nm = EG.dict().members[idx], st = $('stage'), pr = $('person');
+    var m = MEMBERS[idx], nm = EG.dict().members[idx], tm = EG.dict().team[idx], st = $('stage'), pr = $('person');
     st.style.setProperty('--ac', m.ac);
     pr.dataset.e = m.e; pr.innerHTML = ''; var box = document.createElement('div'); box.className = 'fig-box';
-    if (m.video) glPlayer(box, m); else box.innerHTML = silhouette(idx);
+    if (m.video) glPlayer(box, m);
+    else if (m.photo) { box.classList.add('photo'); box.style.aspectRatio = m.w + '/' + m.h; box.appendChild(photo(m)); }
+    else box.innerHTML = silhouette(idx);
     pr.appendChild(box); void pr.offsetWidth;
     var info = $('tInfo'); info.style.animation = 'none'; void info.offsetWidth; info.style.animation = '';
     info.innerHTML = '<span class="lab">' + EG.esc(EG.t('t_label')) + '</span><p class="fn">' + EG.esc(nm[0]) + '</p><h2 class="ln">' + EG.esc(nm[1]) + '</h2>' +
-      '<div class="card"><dl><dt>' + EG.esc(EG.t('t_label')) + '</dt><dd>' + EG.esc(EG.t('t_role')) + '</dd><dt>' + EG.esc(EG.t('t_inst').split(' ')[0]) + '</dt><dd>' + EG.esc(EG.t('t_inst')) + '</dd></dl><p>' + EG.esc(EG.t('t_profile_ph')) + '</p></div>';
+      '<div class="card"><dl><dt>' + EG.esc(EG.t('t_role_lbl')) + '</dt><dd>' + EG.esc(tm.role) + '</dd><dt>' + EG.esc(EG.t('t_inst').split(' ')[0]) + '</dt><dd>' + EG.esc(EG.t('t_inst')) + '</dd></dl><p>' + EG.esc(tm.bio) + '</p></div>';
     $('tCount').textContent = (idx + 1) + ' / ' + MEMBERS.length;
     document.querySelectorAll('#tThumbs button').forEach(function (b, k) { b.classList.toggle('on', k === idx); });
     $('tBar').style.width = '0%';
@@ -82,7 +90,7 @@
   }
   function buildThumbs() {
     var th = $('tThumbs'); th.innerHTML = '';
-    MEMBERS.forEach(function (m, i) { var b = document.createElement('button'); b.style.setProperty('--c', m.ac); b.setAttribute('aria-label', EG.dict().members[i].join(' ')); b.innerHTML = silhouette(i, true); b.onclick = function () { show(i); }; th.appendChild(b); });
+    MEMBERS.forEach(function (m, i) { var b = document.createElement('button'); b.style.setProperty('--c', m.ac); b.setAttribute('aria-label', EG.dict().members[i].join(' ')); if (m.photo) b.appendChild(photo(m, true)); else b.innerHTML = silhouette(i, true); b.onclick = function () { show(i); }; th.appendChild(b); });
   }
   function labels() {
     $('tPrev').innerHTML = ICON.prev; $('tNext').innerHTML = ICON.next; $('tPrev').setAttribute('aria-label', EG.t('t_prev')); $('tNext').setAttribute('aria-label', EG.t('t_next'));

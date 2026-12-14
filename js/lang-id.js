@@ -18,9 +18,9 @@ window.L.id = {
     a_zoom: 'Zoom', a_page: 'Halaman', a_prev: 'Halaman sebelumnya', a_next: 'Halaman berikutnya', a_of: 'dari', a_zin: 'Perbesar', a_zout: 'Perkecil', a_pdf_note: 'Gambar halaman artikel asli. Gunakan zoom (50–300%) dan pemilih halaman.',
     a_fig: 'Gambar', a_tab_label: 'Bagian artikel', a_dl_fail: 'Unduhan tidak dapat dimulai; PDF dibuka di tab baru.',
     t_label: 'Penyusun', t_role: 'Anggota penyusun', t_inst: 'KMI Pondok Modern Tazakka',
-    t_profile_ph: 'Teks pengganti: profil singkat anggota tim ini akan ditambahkan di sini.',
+    t_role_lbl: 'Peran',
     t_prev: 'Anggota sebelumnya', t_next: 'Anggota berikutnya', t_pause: 'Jeda', t_play: 'Putar', t_thumbs: 'Anggota tim', t_stage: 'Panggung tim',
-    t_ph_note: 'Teks pengganti: video anggota akan dipasang setelah diterima.',
+    t_ph_note: 'Foto diambil dari poster tim VOLTREX.',
     i_title: 'Institusi', i_name: 'KMI Pondok Modern Tazakka',
     i_sum: 'Pondok Modern Tazakka adalah lembaga pendidikan Islam modern yang independen di Sidayu, Bandar, Batang, Jawa Tengah. Sistem pendidikannya mengikuti KMI (Kulliyatul Mu\'allimin al-Islamiyah) Gontor.',
     i_addr_l: 'Alamat', i_addr: 'Ds. Sidayu, Kec. Bandar, Kab. Batang, Jawa Tengah 51254',
@@ -50,6 +50,14 @@ window.L.id = {
     rm_uv: 'Fasa R, puncak sore', rm_ov: 'Fasa T, dini hari (beban rendah)', rm_pl: 'Tidak terjadi', rm_vu: 'Mengikuti beban fasa R', rm_iu: 'Hampir setiap periode puncak', rm_oc: 'Fasa R (> 0,8 In)'
   },
   members: [['Nazallul Ilham', 'Muhammad'], ['Muhammad Yusuf Ihsanul', 'Fahri'], ['Muhammad Wildan Putra', 'Aji'], ['Muh. Alfian Ilman', 'Nabrisa'], ['M Zidan', 'Hafizuddin'], ['Daffa Fadhilah', 'Musthofa']],
+  team: [
+    { role: 'Leader', bio: 'Memimpin tim sejak tahap perencanaan hingga perlombaan berlangsung. Ia menyusun rencana kerja, menetapkan target, dan membagi tugas sesuai kemampuan tiap anggota. Selain memantau perkembangan pekerjaan, ia juga menjadi penengah saat muncul perbedaan pendapat dan mengambil keputusan ketika tim menghadapi kendala.' },
+    { role: 'Pro Designer', bio: 'Merancang konsep dan tampilan karya yang akan diperlombakan. Ia mengolah ide-ide tim menjadi sketsa dan rancangan teknis yang jelas sebagai panduan perakitan. Dalam prosesnya, ia mempertimbangkan fungsi, estetika, pemilihan bahan, dan kemudahan pengerjaan.' },
+    { role: 'Pro Designer', bio: 'Merancang konsep dan tampilan karya yang akan diperlombakan. Ia mengolah ide-ide tim menjadi sketsa dan rancangan teknis yang jelas sebagai panduan perakitan. Dalam prosesnya, ia mempertimbangkan fungsi, estetika, pemilihan bahan, dan kemudahan pengerjaan.' },
+    { role: 'Assembly Section', bio: 'Mewujudkan rancangan menjadi karya nyata melalui proses perakitan. Tugasnya meliputi menyiapkan komponen, merangkai setiap bagian, dan memeriksa kesesuaian hasil rakitan dengan desain.' },
+    { role: 'Secretary', bio: 'Bertanggung jawab atas administrasi dan dokumentasi tim. Ia mencatat hasil diskusi, menyusun jadwal kegiatan, serta mengingatkan anggota tentang tenggat yang harus dipenuhi. Berkas pendaftaran, laporan perkembangan, dan dokumen pendukung lainnya ia kelola agar tersusun rapi dan mudah ditemukan.' },
+    { role: 'Operational Section', bio: 'Bertugas mengoperasikan karya dan memastikan seluruh fungsinya berjalan dengan baik. Ia melakukan uji coba, mencatat kinerja, serta mengidentifikasi masalah teknis yang muncul.' }
+  ],
   figs: {
     fig1: 'Gambar 1. Arsitektur sistem deteksi dini anomali tiga fasa',
     fig2: 'Gambar 2. (a) Node deteksi terpasang di MDP; (b) lokasi node (MDP) dan gateway (gedung BLK), berjarak sekitar 356 m',
